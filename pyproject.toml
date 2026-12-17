@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msagen"
+version = "0.1.0"
+description = "Generates msa.json (grid MORA) for flight simulators. FOR FLIGHT SIMULATION ONLY."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "rasterio",
+    "osmium>=4",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["msagen"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

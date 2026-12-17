@@ -1,1 +1,9 @@
 /.idea/
+.venv/
+work/
+store/
+output/
+config.toml
+__pycache__/
+.pytest_cache/
+*.egg-info/
